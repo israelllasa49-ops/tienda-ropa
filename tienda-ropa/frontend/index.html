@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Moda Luna | Tienda de ropa</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div class="logo">
+            Moda Luna
+        </div>
+
+        <nav class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#contacto">Contacto</a>
+
+            <button id="boton-carrito" type="button">
+                Carrito 🛍️
+                <span id="cantidad-carrito">0</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="portada">
+            <div class="contenido-portada">
+                <p class="subtitulo">
+                    Nueva colección
+                </p>
+
+                <h1>
+                    Encuentra un estilo que hable por ti
+                </h1>
+
+                <p>
+                    Ropa moderna, cómoda y seleccionada para cada ocasión.
+                </p>
+
+                <a href="#productos" class="boton-principal">
+                    Ver colección
+                </a>
+            </div>
+        </section>
+
+        <section id="productos" class="seccion-productos">
+
+            <div class="titulo-seccion">
+                <p>Nuestra colección</p>
+                <h2>Productos destacados</h2>
+            </div>
+
+            <div class="filtros">
+                <button
+                    type="button"
+                    class="filtro activo"
+                    data-categoria="todos"
+                >
+                    Todos
+                </button>
+
+                <button
+                    type="button"
+                    class="filtro"
+                    data-categoria="vestidos"
+                >
+                    Vestidos
+                </button>
+
+                <button
+                    type="button"
+                    class="filtro"
+                    data-categoria="blusas"
+                >
+                    Blusas
+                </button>
+
+                <button
+                    type="button"
+                    class="filtro"
+                    data-categoria="pantalones"
+                >
+                    Pantalones
+                </button>
+            </div>
+
+            <div id="contenedor-productos" class="productos">
+                <!-- JavaScript colocará aquí los productos -->
+            </div>
+
+        </section>
+
+        <section id="contacto" class="contacto">
+            <div>
+                <p class="subtitulo">Contáctanos</p>
+
+                <h2>
+                    ¿Tienes alguna consulta?
+                </h2>
+
+                <p>
+                    Escríbenos para conocer tallas, colores y disponibilidad.
+                </p>
+            </div>
+
+            <a
+                class="boton-whatsapp"
+                href="https://wa.me/51990164967"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Escribir por WhatsApp
+            </a>
+        </section>
+
+    </main>
+
+    <aside id="panel-carrito" class="panel-carrito">
+
+        <div class="cabecera-carrito">
+            <h2>Tu carrito</h2>
+
+            <button
+                id="cerrar-carrito"
+                type="button"
+                aria-label="Cerrar carrito"
+            >
+                ✕
+            </button>
+        </div>
+
+        <div id="lista-carrito"></div>
+
+        <div class="resumen-carrito">
+            <p>
+                Total:
+                <strong id="total-carrito">S/ 0.00</strong>
+            </p>
+
+            <button id="comprar-whatsapp" type="button">
+                Comprar por WhatsApp
+            </button>
+        </div>
+
+    </aside>
+
+    <div id="fondo-carrito" class="fondo-carrito"></div>
+
+    <footer>
+        <p>
+            © 2026 Moda Luna. Todos los derechos reservados.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
