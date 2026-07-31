@@ -299,7 +299,7 @@ ${detalle}
 Total: S/ ${total.toFixed(2)}
         `.trim();
 
-        const numeroWhatsApp = "51990164967";
+        const numeroWhatsApp = "51919614161";
 
         const enlace =
             `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensaje)}`;
